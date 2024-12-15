@@ -12,5 +12,5 @@
 </li>
   <li><a href="https://docs.google.com/document/d/1atyH6x7kBKEfDGzC88sBqe7ebeP7uQfwk04ZKQ5VClk/edit?usp=drive_link"> :books: Summary of Sprints </a></li>
 </li>
-  <li><a href="https://docs.google.com/document/d/1yIU85uSMiyyxAJvj6zrObuJ0GLVMWePwNkMeBnsv3bY/edit?usp=drive_link"> :pencil2: User Manual </a></li>
+  <li><a href="https://docs.google.com/document/d/1yIU85uSMiyyxAJvj6zrObuJ0GLVMWePwNkMeBnsv3bY/edit?usp=drive_link"> :book: User Manual </a></li>
 
